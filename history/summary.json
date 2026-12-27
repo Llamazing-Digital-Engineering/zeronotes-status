@@ -4,24 +4,25 @@
     "url": "https://app.zeronotes.is",
     "icon": "https://icons.duckduckgo.com/ip3/app.zeronotes.is.ico",
     "slug": "app",
-    "status": "down",
-    "uptime": "89.29%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "89.29%",
-    "time": 559,
-    "timeDay": 623,
-    "timeWeek": 555,
-    "timeMonth": 557,
-    "timeYear": 559,
+    "status": "up",
+    "uptime": "89.28%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "89.28%",
+    "time": 558,
+    "timeDay": 579,
+    "timeWeek": 549,
+    "timeMonth": 555,
+    "timeYear": 558,
     "dailyMinutesDown": {
       "2026-11-25": 997,
       "2026-11-24": 1440,
       "2026-11-23": 1440,
       "2026-11-22": 1440,
       "2026-11-21": 1440,
-      "2026-11-20": 552
+      "2026-11-20": 552,
+      "2026-12-27": 5
     }
   }
 ]
